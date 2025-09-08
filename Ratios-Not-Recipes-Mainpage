@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratios Not Recipes</title>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; }
+    .ingredient-row { display: flex; gap: 0.5rem; margin-bottom: 0.5rem; }
+    input { padding: 0.25rem; }
+    button { padding: 0.25rem 0.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Ratios Not Recipes — Ingredients</h1>
+
+  <!-- Container for the ingredient form -->
+  <div id="ingredient-form-container">
+    <!-- Dynamic ingredient rows will go here -->
+  </div>
+
+  <!-- Add ingredient button -->
+  <button id="add-ingredient-btn">Add Ingredient</button>
+
+  <!-- Optional: Submit or process button -->
+  <button id="submit-ingredients-btn">Submit</button>
+
+  <!-- Placeholder for scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
