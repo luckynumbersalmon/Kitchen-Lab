@@ -1,0 +1,22 @@
+let ingredients = [];
+
+function ratiosNotRecipes() {
+
+}
+
+function addIngredient() {
+ingredients.push({ name: "", quantity: 0, unit: ""}); // add item to ingredients array
+renderForm(); //re-render form
+}
+
+function removeIngredient() {
+
+}
+
+function updateIngredient() {
+
+}
+
+function print() {
+
+}
